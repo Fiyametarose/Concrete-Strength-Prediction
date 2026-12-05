@@ -1,0 +1,26 @@
+{
+  "dataset": "UCI Concrete Compressive Strength",
+  "n_rows": 1030,
+  "test_size": 0.2,
+  "random_seed": 42,
+  "ridge": {
+    "best_params": {
+      "model__alpha": 0.1
+    },
+    "cv_rmse": 10.627042976382347
+  },
+  "knn": {
+    "best_params": {
+      "model__n_neighbors": 7,
+      "model__p": 2,
+      "model__weights": "distance"
+    },
+    "cv_rmse": 8.377862108796569
+  },
+  "selected_model": "knn",
+  "test": {
+    "rmse": 7.596013243498522,
+    "mae": 5.69314349561132,
+    "r2": 0.7760784204653619
+  }
+}
